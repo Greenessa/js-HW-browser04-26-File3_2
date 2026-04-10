@@ -1,0 +1,45 @@
+body {
+    color: #999;
+
+}
+
+
+.background-cell {
+    background: linear-gradient( #bbb, transparent 1px), linear-gradient( 90deg, #bbb, transparent 1px);
+    background-size: 15px 15px;
+    background-position: center center;
+    text-align: center;
+}
+
+.form-container {
+    display: block;
+    margin: 3% auto;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 70%;
+    min-height: 200px;
+    line-height: 30px; 
+    text-align: center;
+    position: relative; 
+}
+
+td {
+    width: 20%;
+    text-align: left;
+    font-size: large;
+  }
+.info {
+    font-size: larger;
+}
+
+.load {
+    color: black;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+table {
+    margin-left: 5%;
+  }
+
